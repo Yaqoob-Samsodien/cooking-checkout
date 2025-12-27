@@ -58,7 +58,11 @@ header {
 
 h1 {
   margin: 0;
-  font-size: 2rem;
+  font-size: 2.5rem;
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  letter-spacing: 1px;
 }
 
 nav {
